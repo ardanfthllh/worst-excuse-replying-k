@@ -14,6 +14,8 @@ Entry for make.fun's "The Worst Excuse for Replying k to a Three-Paragraph Messa
 
 `main.py` (Python standard library only, no network) assembles the line from its parts, checks it against the gate — a single line, 1–280 characters, not only whitespace — and writes it to `/output/entry.txt`.
 
+Gate check, verified locally 2026-12-03: the program writes exactly the 101-character line above, 1 line, inside the 1–280 character gate.
+
 ## Run it
 
 ```sh
